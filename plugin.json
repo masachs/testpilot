@@ -1,1 +1,12 @@
-Test
+{
+  "name": "testpilot",
+  "description": "A simple test agent.",
+  "version": "1.0.0",
+  "author": {
+    "name": "masachs"
+  },
+  "license": "MIT",
+  "agents": "agents/",
+  "skills": "skills/",
+  "hooks": "hooks.json"
+}
